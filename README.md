@@ -23,7 +23,7 @@ hugo --gc --minify
 
 ## 发布到 GitHub Pages
 
-仓库内已提供 `.github/workflows/pages.yml`，会在推送到 `hugo-source` 时构建并发布，也可以手动运行。线上仓库使用 `hugo-source` 保存源码，旧 `master` 分支保留作迁移前的备份。
+仓库内已提供 `.github/workflows/pages.yml`，会在推送到 `main` 时构建并发布，也可以手动运行。线上仓库使用 `main` 作为默认分支保存 Hugo 源码，`old-version` 分支保留迁移前的旧版本。
 
 1. 把 **hugo-blog 目录里的内容**作为一个 GitHub 仓库的根目录提交。
 2. 在 GitHub 仓库的 **Settings → Pages → Build and deployment → Source** 中选择 **GitHub Actions**。
