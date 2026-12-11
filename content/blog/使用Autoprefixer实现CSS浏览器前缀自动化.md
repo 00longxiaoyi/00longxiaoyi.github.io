@@ -79,8 +79,6 @@ module.exports = {
 }
 ```
 
-感谢观看，如果对你有帮助可以关注本站，龙小亦在此谢过了😊
-
 ---
 
 本文采用 [署名-非商业性使用-相同方式共享 4.0 国际](https://creativecommons.org/licenses/by-nc-sa/4.0/) 许可协议，转载请注明出处。

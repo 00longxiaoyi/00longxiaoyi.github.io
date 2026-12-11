@@ -147,8 +147,6 @@ sudo loginctl enable-linger $USER
 
 ✅ WantedBy=default.target 意味着这个服务会在用户登录 GUI 后启动。
 
-如果对你有帮助可以关注本站哦！！！😊
-
 ---
 
 本文采用 [署名-非商业性使用-相同方式共享 4.0 国际](https://creativecommons.org/licenses/by-nc-sa/4.0/) 许可协议，转载请注明出处。

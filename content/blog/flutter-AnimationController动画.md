@@ -147,8 +147,4 @@ class _MyHomePageState extends State<MyHomePage>
 
 
 
-{{< notice "" >}}
 
-感谢观看，如果对你有帮助可以关注本站，龙小亦在此谢过了😊
-
-{{< /notice >}}
