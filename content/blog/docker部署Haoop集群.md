@@ -5,7 +5,10 @@
   "url": "/2022/05/19/docker部署Haoop集群/",
   "tags": [],
   "categories": [],
-  "description": ""
+  "description": "",
+  "aliases": [
+    "/docker/202305191841/"
+  ]
 }
 
 

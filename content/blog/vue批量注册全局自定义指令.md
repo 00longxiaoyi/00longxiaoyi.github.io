@@ -11,7 +11,10 @@
   "categories": [
     "vue"
   ],
-  "description": ""
+  "description": "",
+  "aliases": [
+    "/vue/202403110142/"
+  ]
 }
 
 vue3批量注册自定义指令，又双叒叕踩坑了

@@ -12,7 +12,10 @@
   "categories": [
     "sqoop"
   ],
-  "description": ""
+  "description": "",
+  "aliases": [
+    "/sqoop/202305191641/"
+  ]
 }
 
 

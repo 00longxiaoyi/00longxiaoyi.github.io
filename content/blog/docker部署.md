@@ -10,7 +10,10 @@
   "categories": [
     "docker"
   ],
-  "description": ""
+  "description": "",
+  "aliases": [
+    "/docker/202305191441/"
+  ]
 }
 
 docker 常见部署方式

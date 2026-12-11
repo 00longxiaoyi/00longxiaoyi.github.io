@@ -9,7 +9,10 @@
   "categories": [
     "css"
   ],
-  "description": "css:text-align: justify;兼容性问题"
+  "description": "css:text-align: justify;兼容性问题",
+  "aliases": [
+    "/css/202310161355/"
+  ]
 }
 
 #### 兼容性问题

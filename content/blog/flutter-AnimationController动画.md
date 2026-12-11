@@ -11,7 +11,10 @@
   "categories": [
     "flutter"
   ],
-  "description": "flutter AnimationController动画"
+  "description": "flutter AnimationController动画",
+  "aliases": [
+    "/flutter/202403152149/"
+  ]
 }
 
 

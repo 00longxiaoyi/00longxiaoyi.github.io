@@ -10,7 +10,10 @@
   "categories": [
     "hive"
   ],
-  "description": ""
+  "description": "",
+  "aliases": [
+    "/hive/202112301536/"
+  ]
 }
 
 

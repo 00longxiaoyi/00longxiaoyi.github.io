@@ -10,7 +10,10 @@
   "categories": [
     "flink"
   ],
-  "description": ""
+  "description": "",
+  "aliases": [
+    "/flink/202302191456/"
+  ]
 }
 
 

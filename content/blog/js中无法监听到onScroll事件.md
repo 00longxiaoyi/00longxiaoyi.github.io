@@ -9,7 +9,10 @@
   "categories": [
     "js"
   ],
-  "description": "js 中无法监听到onScroll事件"
+  "description": "js 中无法监听到onScroll事件",
+  "aliases": [
+    "/js/202306161434/"
+  ]
 }
 
 

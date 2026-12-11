@@ -11,7 +11,10 @@
   "categories": [
     "vue"
   ],
-  "description": "vue 图片懒加载"
+  "description": "vue 图片懒加载",
+  "aliases": [
+    "/vue/202303241007/"
+  ]
 }
 
 

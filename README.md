@@ -35,7 +35,7 @@ hugo --gc --minify
 
 ## 写文章与调整页面
 
-- `content/blog/`：文章，22 篇旧文章已经转换并保存到这里。今后直接修改这里的 Markdown，不再依赖原 `blog-content` 仓库。
+- `content/blog/`：文章，原文章仓库的 22 篇加上从旧线上站点恢复的 3 篇，共 25 篇。今后直接修改这里的 Markdown，不再依赖原 `blog-content` 仓库。
 - `content/about.md`、`friend.md`、`timeline.md`：关于、友链与站点历史。
 - `hugo.toml`：站点信息、导航、评论服务配置。
 - `layouts/index.html`：首页日期与标题列表。
@@ -53,8 +53,8 @@ hugo new content blog/新文章.md
 ## 迁移说明
 
 - 原来的 Hexo 项目保留在相邻的 `hexo-blog-stellar` 目录。
-- 22 篇文章保留标题、分类、标签和日期；无时区的日期按北京时间（UTC+08:00）处理。
-- 已验证 22 个原文章页面的路径都存在。含冒号的旧文章地址使用 Hugo 的转义写法保留。
+- 原文章仓库的 22 篇文章保留标题、分类、标签和日期；无时区的日期按北京时间（UTC+08:00）处理。另从旧站静态页面恢复 3 篇文章，共 25 篇。
+- 原来本地构建的 22 个文章路径保留；线上旧站的 25 个文章地址也全部保留，其中 22 个通过 Hugo aliases 跳转到对应文章，恢复的 3 篇沿用原网址。含冒号的旧文章地址使用 Hugo 的转义写法保留。
 - Hexo `codeblock` 转为 Markdown 代码围栏；Stellar 提示框转为简单的 Hugo `notice` 短代码；图片转为 `figure`。
 - 原标签页和折叠分组转为按顺序排列的小标题与正文；Blobcat 表情转为通用微笑表情。
 - 字体继续使用原站的 **LXGW WenKai Screen（霞鹜文楷屏幕阅读版）**，通过 CDN 加载；Waline 也依赖外部服务。其余页面为静态文件。

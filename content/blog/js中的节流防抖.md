@@ -11,7 +11,10 @@
   "categories": [
     "js"
   ],
-  "description": "js中的节流防抖，在vue中如何通过自定义指令去完成节流防抖"
+  "description": "js中的节流防抖，在vue中如何通过自定义指令去完成节流防抖",
+  "aliases": [
+    "/js/202311111815/"
+  ]
 }
 
 

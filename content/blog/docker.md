@@ -10,7 +10,10 @@
   "categories": [
     "docker"
   ],
-  "description": ""
+  "description": "",
+  "aliases": [
+    "/docker/202305091841/"
+  ]
 }
 
 什么是docker

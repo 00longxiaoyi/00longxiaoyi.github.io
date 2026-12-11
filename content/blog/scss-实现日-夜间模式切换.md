@@ -10,7 +10,10 @@
   "categories": [
     "css"
   ],
-  "description": "scss 实现日/夜间模式切换"
+  "description": "scss 实现日/夜间模式切换",
+  "aliases": [
+    "/css/202311031203/"
+  ]
 }
 
 有项目需要夜间模式，就开始寻找夜间模式的解决方案。因为项目本身用的是`scss`，所以思路是`scss`切换主题。

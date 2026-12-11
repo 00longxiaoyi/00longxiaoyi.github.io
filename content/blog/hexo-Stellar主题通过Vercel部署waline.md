@@ -9,7 +9,10 @@
   "categories": [
     "hexo"
   ],
-  "description": "hexo Stellar主题通过Vercel部署waline"
+  "description": "hexo Stellar主题通过Vercel部署waline",
+  "aliases": [
+    "/hexo/202404281631/"
+  ]
 }
 
 > 一直想给自己的博客添加评论系统，拖到了现在终于加上了。本文是傻瓜式教程，如果嫌麻烦可以直接参考`XAOXUU`的，地址在下方。本文使用的是`waline`评论插件，通过`Vercel`部署。
