@@ -1,0 +1,41 @@
+:root {
+  --width: 720px;
+  --font-main: "LXGW WenKai Screen", "LXGW WenKai", sans-serif;
+  --font-secondary: "LXGW WenKai Screen", "LXGW WenKai", sans-serif;
+  --font-scale: 17px;
+}
+
+/* 预留滚动条空间，避免长短页面切换时内容左右移动。 */
+html { scrollbar-gutter: stable; }
+@supports not (scrollbar-gutter: stable) {
+  html { overflow-y: scroll; }
+}
+
+body { line-height: 1.75; }
+header { margin-bottom: 2rem; }
+nav a { display: inline-block; margin-right: 1rem; }
+a { text-underline-offset: .2em; }
+time, code, pre, input, textarea, button, select { font-family: var(--font-secondary); }
+pre { max-width: 100%; overflow-x: auto; padding: .75rem; box-sizing: border-box; }
+.highlight pre { min-width: 0; width: auto; }
+main > h1 { font-size: 1.5em; }
+ul.blog-posts li { margin: .7rem 0; gap: .75rem; }
+ul.blog-posts li span { flex: 0 0 105px; }
+ul.blog-posts li a { min-width: 0; }
+footer { text-align: left; margin-top: 2rem; opacity: .75; font-size: .875em; }
+.notice { margin: 1.5rem 0; border-left: 2px solid #999; padding: .25rem 1rem; }
+.notice > :first-child { margin-top: 0; }
+.notice > :last-child { margin-bottom: 0; }
+figure { margin: 1.5rem 0; }
+figure img { height: auto; }
+figcaption { opacity: .75; font-size: .9em; }
+.blog-post-comments { margin-top: 3rem; --waline-font-size: 16px; }
+main { min-width: 0; }
+main table { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; }
+th, td { padding: .35rem .6rem; border-bottom: 1px solid #8886; }
+@media (max-width: 480px) {
+  body { padding: 20px 16px; }
+  ul.blog-posts li { gap: .5rem; }
+  ul.blog-posts li span { flex-basis: 92px; }
+  time { font-size: 14px; }
+}

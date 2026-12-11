@@ -1,0 +1,60 @@
+baseURL = 'https://longxiaoyi.com.cn/'
+title = 'Long Xiaoyi'
+locale = 'zh-CN'
+defaultContentLanguage = 'zh'
+theme = 'hugo-bearblog'
+enableRobotsTXT = true
+# 保留原文章文件名的大小写。
+disablePathToLower = true
+
+[params]
+  author = '龙小亦'
+  description = '业精于勤，荒于嬉；行成于思，毁于随。'
+  title = 'Long Xiaoyi'
+  favicon = 'favicon.ico'
+  dateFormat = '2006-01-02'
+  hideMadeWithLine = true
+
+[params.waline]
+  enabled = false
+  serverURL = 'https://comment.longxiaoyi.com.cn'
+
+[permalinks]
+  blog = '/:year/:month/:day/:slug/'
+
+[taxonomies]
+  tag = 'tags'
+  category = 'categories'
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[markup.highlight]
+  style = 'friendly'
+  lineNos = false
+  codeFences = true
+
+[[menus.main]]
+  name = '首页'
+  pageRef = '/'
+  weight = 10
+[[menus.main]]
+  name = '归档'
+  pageRef = '/blog'
+  weight = 20
+[[menus.main]]
+  name = '分类'
+  pageRef = '/categories'
+  weight = 25
+[[menus.main]]
+  name = '关于'
+  pageRef = '/about'
+  weight = 30
+[[menus.main]]
+  name = '友链'
+  pageRef = '/friend'
+  weight = 40
+[[menus.main]]
+  name = '本站'
+  pageRef = '/timeline'
+  weight = 50

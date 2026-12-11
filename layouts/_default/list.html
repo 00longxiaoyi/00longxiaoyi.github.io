@@ -1,0 +1,46 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+{{ .Content }}
+
+{{ if eq .Kind "taxonomy" }}
+<ul class="taxonomy-list">
+  {{ range .Data.Terms.Alphabetical }}
+  <li><a href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a> <small>（{{ .Count }} 篇）</small></li>
+  {{ else }}
+  <li>暂无分类。</li>
+  {{ end }}
+</ul>
+
+{{ else if and (eq .Kind "section") (eq .Section "blog") }}
+  {{ range .Pages.GroupByDate "2006" }}
+  <section class="archive-year" aria-labelledby="year-{{ .Key }}">
+    <h2 id="year-{{ .Key }}">{{ .Key }}</h2>
+    <ul class="blog-posts">
+      {{ range .Pages.ByDate.Reverse }}
+      <li>
+        <span><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time></span>
+        <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+      </li>
+      {{ end }}
+    </ul>
+  </section>
+  {{ else }}
+  <p>暂无文章。</p>
+  {{ end }}
+
+{{ else }}
+{{ if eq .Kind "term" }}
+<p><a href="{{ .Parent.RelPermalink }}">全部{{ .Parent.Title }}</a> · <a href="{{ with .Site.GetPage "/blog" }}{{ .RelPermalink }}{{ end }}">全部文章</a></p>
+{{ end }}
+<ul class="blog-posts">
+  {{ range .Pages.ByDate.Reverse }}
+  <li>
+    {{ if .IsPage }}<span><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time></span>{{ end }}
+    <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+  </li>
+  {{ else }}
+  <li>暂无文章。</li>
+  {{ end }}
+</ul>
+{{ end }}
+{{ end }}

@@ -1,0 +1,13 @@
+{{ define "title" }}{{ .Site.Title }}{{ end }}
+{{ define "main" }}
+{{ .Content }}
+<ul class="blog-posts">
+  {{ range first 5 (where .Site.RegularPages "Section" "blog").ByDate.Reverse }}
+  <li>
+    <span><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time></span>
+    <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+  </li>
+  {{ end }}
+</ul>
+<p><a href="{{ with .Site.GetPage "/blog" }}{{ .RelPermalink }}{{ end }}">全部文章 →</a></p>
+{{ end }}

@@ -1,0 +1,17 @@
+{{ if and .IsPage (eq .Section "blog") .Site.Params.waline.enabled (ne .Params.comments false) }}
+<section class="blog-post-comments" aria-label="评论"><div id="waline"></div></section>
+<link rel="stylesheet" href="https://unpkg.com/@waline/client@v2/dist/waline.css">
+<script type="module">
+  import { init } from 'https://unpkg.com/@waline/client@v2/dist/waline.mjs';
+  init({
+    el: '#waline',
+    serverURL: {{ .Site.Params.waline.serverURL }},
+    path: {{ .RelPermalink }},
+    dark: 'auto',
+    locale: { placeholder: '说点啥吧！' },
+    emoji: ['https://gcore.jsdelivr.net/gh/norevi/waline-blobcatemojis@1.0/blobs'],
+    pageview: false,
+    comment: false
+  });
+</script>
+{{ end }}
