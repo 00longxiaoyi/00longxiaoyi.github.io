@@ -40,7 +40,12 @@ jobs:
         id: pages
         uses: actions/configure-pages@v5
       - name: Build static site
-        run: hugo --gc --minify --baseURL "${{ steps.pages.outputs.base_url }}/"
+        env:
+          SITE_BASE_URL: ${{ steps.pages.outputs.base_url }}
+        run: |
+          site_host_path="${SITE_BASE_URL#http://}"
+          site_host_path="${site_host_path#https://}"
+          hugo --gc --minify --baseURL "https://${site_host_path%/}/"
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
